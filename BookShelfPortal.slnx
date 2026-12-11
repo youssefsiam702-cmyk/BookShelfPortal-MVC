@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="BookShelfPortal.BLL/BookShelfPortal.BLL.csproj" />
+  <Project Path="BookShelfPortal.DAL/BookShelfPortal.DAL.csproj" />
+  <Project Path="BookShelfPortal/BookShelfPortal.csproj" />
+</Solution>
